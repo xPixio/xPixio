@@ -1,7 +1,18 @@
-[Moja strona](https://xpixio.github.io/)
+<h1 align="center">xPixio</h1>
 
+<p align="center">
+  <a href="https://xpixio.github.io/">
+    <img src="./assets/profil.png" width="720" alt="Ciemna karta profilu xPixio z linkami do GitHuba i HeroBota">
+  </a>
+</p>
 
-<!---
-xPixio/xPixio is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-You can click the Preview link to take a look at your changes.
---->
+<p align="center">
+  <a href="https://xpixio.github.io/"><strong>Moja strona</strong></a>
+  ·
+  <a href="https://github.com/xPixio?tab=repositories">Repozytoria</a>
+</p>
+
+## Projekty
+
+- **[HeroBot](https://github.com/xPixio/HeroBot)** — fork moda do Minecrafta z botami, które potrafią walczyć. Przeniesiony na wersję 26.2.
+- **[xpixio.github.io](https://github.com/xPixio/xpixio.github.io)** — kod mojej strony profilowej, opartej na szablonie LittleLink i hostowanej na GitHub Pages.
