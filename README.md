@@ -2,7 +2,7 @@
 
 <p align="center">
   <a href="https://xpixio.github.io/">
-    <img src="./assets/profil.png" width="720" alt="Ciemna karta profilu xPixio z linkami do GitHuba i HeroBota">
+    <img src="./assets/profil.jpg" width="720" alt="Profil xPixio na tle nocnego lasu z animowanym awatarem i linkami do Discorda, GitHuba i HeroBota">
   </a>
 </p>
 
